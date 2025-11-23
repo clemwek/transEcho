@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h3>transEcho</h3>
+            <button id="btnClose" class="btn-close">×</button>
+        </div>
+
+        <div class="controls">
+            <select id="targetLang"></select>
+            <button id="toggleCapture" class="btn-primary">Start Capture</button>
+        </div>
+
+        <div class="status-bar">
+            <span id="status">Ready</span>
+            <span id="modeIndicator" class="badge">Remote</span>
+        </div>
+
+        <div class="output-area">
+            <label>Original</label>
+            <div id="transcript" class="box"></div>
+        </div>
+
+        <div class="output-area">
+            <label>Translation</label>
+            <div id="translation" class="box"></div>
+        </div>
+
+        <button id="openOptions" class="btn-secondary">Settings</button>
+    </div>
+    <script type="module" src="popup.js"></script>
+</body>
+
+</html>
